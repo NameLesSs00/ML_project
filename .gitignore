@@ -1,0 +1,29 @@
+# Dataset — large file, do not commit (keep folder via .gitkeep)
+data/*
+!data/.gitkeep
+
+# Virtual environment — do not commit packages (keep folder via .gitkeep)
+.venv/*
+!.venv/.gitkeep
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Saved models
+models/*.pkl
+models/*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Intermediate processed data
+data/processed_*.parquet
+data/processed_*.csv
